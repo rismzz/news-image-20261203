@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+STATUS.md
+out/
+__pycache__/
+*.tar.gz
